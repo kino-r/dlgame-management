@@ -37,7 +37,6 @@ secrets*.json
 /rules/
 /フォルダ案内.md
 /参考写真/
-/README.md
 /PROJECT.md
 /tools/transfer_nest.py
 /tools/move-nest.cmd
